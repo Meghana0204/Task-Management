@@ -1,0 +1,31 @@
+.footer {
+  background: linear-gradient(135deg, #0f172a 0%, #1a2332 100%);
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+  padding: 20px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-text {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer {
+    padding: 15px;
+    margin-top: 30px;
+  }
+
+  .footer-text {
+    font-size: 12px;
+  }
+}
